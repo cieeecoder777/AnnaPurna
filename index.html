@@ -1,13 +1,471 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>mealbridge</title>
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AnnaPurna Relief - Turning Food Waste Into Hope</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#00855d",
+                        "inverse-surface": "#283044",
+                        "on-secondary-fixed": "#002117",
+                        "primary-fixed": "#85f8c4",
+                        "on-background": "#131b2e",
+                        "on-tertiary-fixed-variant": "#3a485b",
+                        "surface-dim": "#d2d9f4",
+                        "primary-fixed-dim": "#68dba9",
+                        "surface-container": "#eaedff",
+                        "surface-tint": "#006c4a",
+                        "on-secondary-fixed-variant": "#0b513d",
+                        "surface-variant": "#dae2fd",
+                        "secondary-container": "#adedd3",
+                        "tertiary": "#4f5d71",
+                        "tertiary-fixed": "#d5e3fc",
+                        "surface": "#faf8ff",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#0d1c2e",
+                        "outline-variant": "#bccac0",
+                        "outline": "#6d7a72",
+                        "on-primary-fixed": "#002114",
+                        "tertiary-container": "#67758b",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#b9c7df",
+                        "on-surface": "#131b2e",
+                        "surface-container-low": "#f2f3ff",
+                        "surface-container-high": "#e2e7ff",
+                        "surface-container-highest": "#dae2fd",
+                        "on-tertiary-container": "#fdfcff",
+                        "background": "#faf8ff",
+                        "on-secondary-container": "#306d58",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#faf8ff",
+                        "on-primary": "#ffffff",
+                        "primary": "#006948",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#005137",
+                        "inverse-primary": "#68dba9",
+                        "secondary-fixed": "#b0f0d6",
+                        "secondary": "#2b6954",
+                        "inverse-on-surface": "#eef0ff",
+                        "secondary-fixed-dim": "#95d3ba",
+                        "on-tertiary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#3d4a42",
+                        "on-error": "#ffffff",
+                        "on-primary-container": "#f5fff7"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "12px",
+                        "margin": "32px",
+                        "xs": "4px",
+                        "xl": "80px",
+                        "md": "24px",
+                        "lg": "48px",
+                        "gutter": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Plus Jakarta Sans"],
+                        "h2": ["Plus Jakarta Sans"],
+                        "h1": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "h3": ["24px", {"lineHeight": "1.3", "letterSpacing": "0em", "fontWeight": "600"}],
+                        "h2": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                        "label-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
   </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
-</html>
+<body class="bg-background font-body-md text-on-background selection:bg-primary-fixed">
+<header class="bg-white/70 backdrop-blur-xl dark:bg-slate-900/70 fixed top-0 w-full z-50 border-b border-slate-200/50 dark:border-slate-800/50 shadow-sm">
+<div class="flex items-center justify-between px-6 h-16 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="volunteer_activism">volunteer_activism</span>
+<span class="text-xl font-bold tracking-tight text-slate-900 dark:text-white font-h3">AnnaPurna Relief</span>
+</div>
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="text-emerald-600 font-semibold font-label-sm" href="#">Home</a>
+<a class="text-slate-500 dark:text-slate-400 hover:bg-slate-100/50 transition-colors font-label-sm px-3 py-2 rounded-lg" href="#how-it-works">How It Works</a>
+<a class="text-slate-500 dark:text-slate-400 hover:bg-slate-100/50 transition-colors font-label-sm px-3 py-2 rounded-lg" href="#ngo-list">Partners</a>
+<a class="text-slate-500 dark:text-slate-400 hover:bg-slate-100/50 transition-colors font-label-sm px-3 py-2 rounded-lg" href="#alerts">Live Feed</a>
+<button class="bg-primary text-on-primary px-5 py-2 rounded-lg font-label-sm active:scale-95 duration-200 transition-all shadow-md">Donate Food</button>
+</nav>
+<div class="flex items-center gap-4">
+<div class="w-8 h-8 rounded-full bg-slate-200 overflow-hidden border border-slate-300">
+<img alt="Profile" data-alt="professional headshot of a smiling community organizer with soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCp-0fIEcOC9H3XhCLpYNA1w00fgp2RfEQ3dzhfZBelfsCRS6qDCojnZLJGZpS-AXNd3fb7QwqhL4DS6UNER-j1X6kvHn4lYPE7yr9pLCUQcqRRqVf9mORYZ1bw_O4feP-w9RZh-wcHrv80QW_akXdS07TA77RYTjfywJ_EzPoXUmITpAsrlzHESwNHJSWF8lVY5lxAirW5dKOWIM-jXE5Vma9cQ6dnD8pyY2LeQIGiIEGJu5kX4pA8liO-sd-Lt8MQ86z__0aVU_vp"/>
+</div>
+<button class="md:hidden material-symbols-outlined text-slate-600" data-icon="menu">menu</button>
+</div>
+</div>
+</header>
+<main class="pt-16 pb-24 md:pb-0">
+<section class="relative min-h-[751px] flex items-center justify-center px-6 overflow-hidden">
+<div class="absolute inset-0 z-0">
+  <!-- Removed background image -->
+  <div class="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background"></div>
+</div>
+<div class="relative z-10 max-w-4xl text-center space-y-md">
+<span class="inline-block px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm">AnnaPurna Relief Initiative</span>
+<h1 class="font-h1 text-h1 text-on-background lg:text-7xl leading-tight">Turning Food Waste Into <span class="text-primary">Hope</span></h1>
+<p class="text-body-lg text-tertiary-container max-w-2xl mx-auto">Connecting surplus from donors directly to the plates of those who need it most. Efficient, transparent, and community-driven logistics for human relief.</p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-gutter pt-md">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-xl font-label-sm shadow-xl active:scale-95 transition-all w-full sm:w-auto">Start Donation</button>
+<button class="glass border border-outline/20 px-8 py-4 rounded-xl font-label-sm active:scale-95 transition-all w-full sm:w-auto">Partner with Us</button>
+</div>
+</div>
+</section>
+<section class="max-w-screen-2xl mx-auto px-6 py-xl grid grid-cols-1 lg:grid-cols-2 gap-xl items-center">
+<div class="space-y-md">
+<h2 class="font-h2 text-h2">The Bridge Between <span class="text-error">Excess</span> and <span class="text-primary">Necessity</span></h2>
+<div class="space-y-gutter">
+<div class="flex gap-4 p-md rounded-2xl bg-surface-container-low border border-slate-100">
+<div class="w-12 h-12 rounded-xl bg-error/10 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-error" data-icon="delete_outline">delete_outline</span>
+</div>
+<div>
+<h3 class="font-h3 text-body-lg font-bold">1.3 Billion Tons Wasted</h3>
+<p class="text-tertiary-container">Global food waste annually while millions go hungry. We tackle the logistics of the 'last mile'.</p>
+</div>
+</div>
+<div class="flex gap-4 p-md rounded-2xl bg-secondary-container/20 border border-emerald-100">
+<div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div>
+<h3 class="font-h3 text-body-lg font-bold">Smart Redistribution</h3>
+<p class="text-tertiary-container">Our AI-driven platform matches real-time surplus with NGO demand, reducing pickup times by 40%.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-square rounded-3xl overflow-hidden shadow-2xl">
+<img alt="Solution" class="w-full h-full object-cover" data-alt="volunteer handing a box of fresh green vegetables to a recipient, high-quality photography, authentic human connection" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5Cs6Qu271W0KekEdzCnqaWyNsQG0tqAeHdGGdy2PPXhOegk78xql4ud24k4ySvRHPjKkcpckBXhd_bYEl9NPVlY23UGbG90WUS6a6_WZPesfZbtocVZZ0B5FHOhLNFbnl7pcSSrvhUwC9ALWS_rLv2uc9jLImzCr_j1Zqyg1a0px20-1LTqAPfPlgpNc1nydrkJ43qH03QfhGIujZt1DiFhbK3PO9c_nXav2h-1ek3vs7b8ykxOh6g99XjFywn6XV2PBRqoZzuTQf"/>
+</div>
+<div class="absolute -bottom-6 -left-6 glass p-6 rounded-2xl shadow-xl border border-white/50 max-w-xs">
+<p class="text-body-md font-bold text-primary italic">"Be The First to Help In the Field of Saving Food for today,Tommorow & Yesterday ."</p>
+<p class="text-label-sm text-tertiary-container mt-2">— AnnaPurna Relief</p>
+</div>
+</div>
+</section>
+<section class="bg-surface-container py-xl px-6" id="how-it-works">
+<div class="max-w-screen-2xl mx-auto">
+<div class="text-center mb-xl">
+<h2 class="font-h2 text-h2 mb-sm">A Seamless Cycle of Care</h2>
+<p class="text-tertiary-container max-w-xl mx-auto">Our four-step logistics engine ensures safety, speed, and dignity.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="relative p-gutter bg-white rounded-3xl shadow-sm border border-slate-100 group hover:shadow-md transition-all">
+<span class="text-h1 font-black text-slate-100 absolute top-2 right-4">01</span>
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="restaurant">restaurant</span>
+<h4 class="font-h3 text-body-lg mb-2">Donor Posts</h4>
+<p class="text-label-sm text-tertiary-container">Restaurants or households list surplus via our quick-form.</p>
+</div>
+<div class="relative p-gutter bg-white rounded-3xl shadow-sm border border-slate-100 group hover:shadow-md transition-all">
+<span class="text-h1 font-black text-slate-100 absolute top-2 right-4">02</span>
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="verified">verified</span>
+<h4 class="font-h3 text-body-lg mb-2">NGO Claims</h4>
+<p class="text-label-sm text-tertiary-container">Nearby verified NGOs receive alerts and claim the food.</p>
+</div>
+<div class="relative p-gutter bg-white rounded-3xl shadow-sm border border-slate-100 group hover:shadow-md transition-all">
+<span class="text-h1 font-black text-slate-100 absolute top-2 right-4">03</span>
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="local_shipping">local_shipping</span>
+<h4 class="font-h3 text-body-lg mb-2">Pickup</h4>
+<p class="text-label-sm text-tertiary-container">Volunteer drivers or NGO staff execute the pickup.</p>
+</div>
+<div class="relative p-gutter bg-white rounded-3xl shadow-sm border border-slate-100 group hover:shadow-md transition-all">
+<span class="text-h1 font-black text-slate-100 absolute top-2 right-4">04</span>
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="home_heart">home</span>
+<h4 class="font-h3 text-body-lg mb-2">Delivery</h4>
+<p class="text-label-sm text-tertiary-container">Fresh meals are served to those in need within 2 hours.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-screen-2xl mx-auto px-6 py-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<div class="lg:col-span-7 bg-white p-lg rounded-[2rem] shadow-xl border border-slate-100">
+<h3 class="font-h2 text-h3 mb-gutter flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="list_alt">list_alt</span>
+                        Request Food Pickup
+                    </h3>
+<form class="space-y-gutter">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="space-y-xs">
+<label class="text-label-sm text-on-surface-variant px-1">Meal Type</label>
+<select class="w-full bg-surface-container-low border border-outline-variant rounded-xl p-3 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all">
+<option>Cooked Meal (Veg)</option>
+<option>Cooked Meal (Non-Veg)</option>
+<option>Raw Groceries</option>
+<option>Bakery Items</option>
+</select>
+</div>
+<div class="space-y-xs">
+<label class="text-label-sm text-on-surface-variant px-1">Quantity (Servings)</label>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-xl p-3 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="e.g. 50" type="number"/>
+</div>
+</div>
+<div class="space-y-xs">
+<label class="text-label-sm text-on-surface-variant px-1">Pickup Address</label>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-xl p-3 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="123 Harmony Street, Downtown" type="text"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="space-y-xs">
+<label class="text-label-sm text-on-surface-variant px-1">Expiry Time</label>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-xl p-3 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" type="time"/>
+</div>
+<div class="space-y-xs">
+<label class="text-label-sm text-on-surface-variant px-1">Contact Phone</label>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-xl p-3 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="+1 (555) 000-0000" type="tel"/>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary font-bold py-4 rounded-xl shadow-lg hover:shadow-primary/20 transition-all active:scale-[0.98]" type="submit">Submit Request</button>
+</form>
+</div>
+<div class="lg:col-span-5 space-y-gutter">
+<div class="glass p-gutter rounded-[2rem] border border-white/50 shadow-lg" id="alerts">
+<h3 class="font-h3 text-body-lg font-bold mb-4 flex items-center justify-between">
+                            Live Feed
+                            <span class="flex h-2 w-2 rounded-full bg-primary animate-pulse"></span>
+</h3>
+<div class="space-y-sm max-h-[350px] overflow-y-auto pr-2">
+<div class="p-sm bg-white/50 rounded-xl border border-white/20 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="history">history</span>
+<div>
+<p class="text-label-sm font-bold">20 Healthy Salads available</p>
+<p class="text-[12px] text-tertiary-container">Downtown Bistro • 2 mins ago</p>
+</div>
+</div>
+<div class="p-sm bg-white/50 rounded-xl border border-white/20 flex items-start gap-3 opacity-80">
+<span class="material-symbols-outlined text-primary" data-icon="history">history</span>
+<div>
+<p class="text-label-sm font-bold">15kg Rice &amp; Lentils claimed</p>
+<p class="text-[12px] text-tertiary-container">By Hope Shelter • 12 mins ago</p>
+</div>
+</div>
+<div class="p-sm bg-white/50 rounded-xl border border-white/20 flex items-start gap-3 opacity-60">
+<span class="material-symbols-outlined text-primary" data-icon="history">history</span>
+<div>
+<p class="text-label-sm font-bold">New Pickup Request</p>
+<p class="text-[12px] text-tertiary-container">Sunrise Cafe • 45 mins ago</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-inverse-surface text-white p-gutter rounded-[2rem] shadow-xl">
+<h3 class="font-h3 text-body-lg font-bold mb-4">Live Pickup Status</h3>
+<div class="space-y-md">
+<div class="flex items-center justify-between text-label-sm">
+<span>Order #MB-8291</span>
+<span class="px-2 py-0.5 bg-primary/20 text-primary-fixed-dim rounded-full text-[10px]">IN TRANSIT</span>
+</div>
+<div class="relative h-1 w-full bg-slate-700 rounded-full overflow-hidden">
+<div class="absolute top-0 left-0 h-full w-2/3 bg-primary"></div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="moped">moped</span>
+</div>
+<div>
+<p class="text-label-sm font-bold">Rider: Alex Chen</p>
+<p class="text-[12px] text-slate-400">ETA: 8 mins to Downtown Bistro</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-screen-2xl mx-auto px-6 py-xl" id="ngo-list">
+<div class="flex flex-col md:flex-row items-end justify-between mb-lg gap-gutter">
+<div>
+<h2 class="font-h2 text-h2 mb-2">Verified NGO Partners</h2>
+<p class="text-tertiary-container">Vetted organizations ensuring your donation reaches the right hands.</p>
+</div>
+<button class="text-primary font-bold flex items-center gap-2 hover:gap-3 transition-all">View All <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span></button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-white rounded-3xl p-md border border-slate-100 shadow-sm hover:shadow-lg transition-all group">
+<div class="h-40 rounded-2xl overflow-hidden mb-md">
+<img alt="NGO 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="vibrant vegetable market stall with organic produce, bright morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzBgxIU2pq_ZCM5otaV9B9BVVWG7vz_OVgRWinpIbTuwT_vRg7fquoZnwFxAg2LSacFV3cJjuNAjeZLtjAWjLaRRIokTODZF7XmajcOHKGxBVWQupuOd6D_HNzA_BIx4lslRql7jYLIi6zwhB3tXUI2YJi8XdGaDBvNZIGYtMvpPKDan9M3J6Ifs2gdl2mvQaRtfQUin1Jiw9DIUsCpv2ZMo5530jbe85yLtQkNH9gCgO74TdAWfnxvttx3uKnDtcZjD7IRMgXz5_0"/>
+</div>
+<div class="flex items-center gap-2 mb-2">
+<h4 class="font-h3 text-body-lg font-bold">Harbor Hope</h4>
+<span class="material-symbols-outlined text-primary text-sm" data-icon="verified" data-weight="fill">verified</span>
+</div>
+<p class="text-label-sm text-tertiary-container mb-4">Focus: Homeless shelters and nightly community kitchens in North District.</p>
+<div class="flex items-center gap-4 text-[12px] text-on-surface-variant font-bold">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="group">group</span> 4,500+ Served</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="star">star</span> 4.9 Rating</span>
+</div>
+</div>
+<div class="bg-white rounded-3xl p-md border border-slate-100 shadow-sm hover:shadow-lg transition-all group">
+<div class="h-40 rounded-2xl overflow-hidden mb-md">
+<img alt="Solution" class="w-full h-full object-cover"
+src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=1200&q=80"/>
+</div>
+<div class="flex items-center gap-2 mb-2">
+<h4 class="font-h3 text-body-lg font-bold">Green Plates</h4>
+<span class="material-symbols-outlined text-primary text-sm" data-icon="verified" data-weight="fill">verified</span>
+</div>
+<p class="text-label-sm text-tertiary-container mb-4">Focus: School meal supplements and youth nutrition programs in rural belts.</p>
+<div class="flex items-center gap-4 text-[12px] text-on-surface-variant font-bold">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="group">group</span> 2,100+ Served</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="star">star</span> 4.8 Rating</span>
+</div>
+</div>
+<div class="bg-white rounded-3xl p-md border border-slate-100 shadow-sm hover:shadow-lg transition-all group">
+<div class="h-40 rounded-2xl overflow-hidden mb-md">
+<img alt="NGO 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="large industrial soup pot with healthy broth, warm kitchen steam and lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA53aUMAgAwU2iNRevXUXTzaN1lmVaTcOmQbzrv1g00ugicIiMreLNWj0-uFRRKmj0zNwprBdMJPZCJNTqXDm-qJbG4UsEcNhDajCdr8pUSkZgxcc_1R7cTmdMZ_62N6KeDYswxK90FSu5MSyMWlk6s7lPNO0L1yDy4odkeBpBxZHL3rZjNlgYG7Byw8T4J7qgMcOTxx0O6RKQUTtSz9WdPjjIqID3jxrOtC3NnIOKEVlcAv9zc1ktWaoCAVPQHLmyBrh8rLCiF2Kzn"/>
+</div>
+<div class="flex items-center gap-2 mb-2">
+<h4 class="font-h3 text-body-lg font-bold">Unity Kitchens</h4>
+<span class="material-symbols-outlined text-primary text-sm" data-icon="verified" data-weight="fill">verified</span>
+</div>
+<p class="text-label-sm text-tertiary-container mb-4">Focus: Disaster relief and temporary camps for displaced families.</p>
+<div class="flex items-center gap-4 text-[12px] text-on-surface-variant font-bold">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="group">group</span> 8,200+ Served</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="star">star</span> 5.0 Rating</span>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-primary text-on-primary py-xl">
+<div class="max-w-screen-2xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-xl text-center">
+<div class="space-y-2">
+<p class="text-h4 font-black">Availabel Soon?</p>
+<p class="text-label-sm opacity-90 uppercase tracking-widest">Meals Delivered</p>
+</div>
+<div class="space-y-2">
+<p class="text-h4 font-black">Availabel Soon?</p>
+<p class="text-label-sm opacity-90 uppercase tracking-widest">Active Donors</p>
+</div>
+<div class="space-y-2">
+<p class="text-h4 font-black">Availabel Soon?</p>
+<p class="text-label-sm opacity-90 uppercase tracking-widest">Cities Covered</p>
+</div>
+<div class="space-y-2">
+<p class="text-h4 font-black">Availabel Soon?</p>
+<p class="text-label-sm opacity-90 uppercase tracking-widest">Food Waste Analying(%)</p>
+</div>
+</div>
+</section>
+<footer class="bg-inverse-surface text-slate-300 pt-xl pb-base md:pb-xl">
+<div class="max-w-screen-2xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-xl">
+<div class="col-span-1 md:col-span-1 space-y-md">
+<div class="flex items-center gap-2 text-white">
+<span class="material-symbols-outlined text-primary-fixed-dim text-2xl" data-icon="volunteer_activism">volunteer_activism</span>
+<span class="text-xl font-bold font-h3">AnnaPurna Relief</span>
+</div>
+<p class="text-label-sm">Building the world's most efficient platform for food dignity and sustainability.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<img alt="Social" class="w-5 h-5 rounded-sm invert opacity-80" data-alt="minimalist social media icon" src="https://img.freepik.com/free-vector/instagram-logo_1199-122.jpg?semt=ais_hybrid&w=740&q=80"/>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<img alt="Social" class="w-5 h-5 rounded-sm invert opacity-80" data-alt="minimalist social media icon" src="https://images.hindustantimes.com/tech/img/2023/09/21/1600x900/fb_1695273515215_1695273522698.jpg"/>
+</a>
+</div>
+</div>
+<div class="space-y-md">
+<h5 class="text-white font-bold">Quick Links</h5>
+<ul class="space-y-sm text-label-sm">
+<li><a class="hover:text-primary transition-colors" href="#">About AnnaPurna Relief</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Food Safety Guidelines</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Donor FAQ</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">NGO Verification</a></li>
+</ul>
+</div>
+<div class="space-y-md">
+<h5 class="text-white font-bold">Management Team Help</h5>
+<ul class="space-y-sm text-label-sm">
+<li>Shivam Raj, +91 xxxxx-xxxxx</li>
+<li>Sneha Mishra,+91 xxxxx-xxxxx</li>
+<li>Shalu Singh,+91 xxxxx-xxxxx</li>
+<li>Shivam Kumar,+91 xxxxx-xxxxx</li>
+</ul>
+</div>
+<div class="space-y-md">
+<h5 class="text-white font-bold">Contact Support</h5>
+<ul class="space-y-sm text-label-sm">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm" data-icon="mail">mail</span>AnnaPurnaRelief@.org</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm" data-icon="call">call</span>+91 9661969938</li>
+<li class="mt-md p-md bg-slate-800 rounded-xl border border-slate-700">
+<p class="font-bold text-white mb-2">Join our newsletter</p>
+<div class="flex gap-2">
+<input class="bg-slate-900 border-none rounded-lg p-2 text-[12px] w-full" placeholder="Email" type="email"/>
+<button class="bg-primary p-2 rounded-lg text-white material-symbols-outlined" data-icon="send">send</button>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="max-w-screen-2xl mx-auto px-6 mt-xl pt-gutter border-t border-slate-800 text-[10px] flex flex-col md:flex-row justify-between items-center gap-4">
+<p>© 2026 AnnaPurna Relief Initiative. All rights reserved. Registered Charity #882910.</p>
+<div class="flex gap-gutter">
+<a class="hover:text-white" href="#">Privacy Policy</a>
+<a class="hover:text-white" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</main>
+<nav class="bg-white/80 backdrop-blur-lg dark:bg-slate-900/80 fixed bottom-0 w-full z-50 rounded-t-2xl border-t border-slate-200/50 dark:border-slate-800/50 shadow-[0_-4px_20px_rgba(15,23,42,0.05)] md:hidden">
+<div class="flex justify-around items-center px-4 h-20 pb-safe">
+<a class="flex flex-col items-center justify-center text-emerald-600 dark:text-emerald-400 relative after:content-[''] after:absolute after:-bottom-1 after:w-1 after:h-1 after:bg-emerald-600 after:rounded-full" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-emerald-500 transition-all" href="#how-it-works">
+<span class="material-symbols-outlined" data-icon="volunteer_activism">volunteer_activism</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium">Relief</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-emerald-500 transition-all" href="#alerts">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium">Impact</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-emerald-500 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium">Account</span>
+</a>
+</div>
+</nav>
+</body></html>
